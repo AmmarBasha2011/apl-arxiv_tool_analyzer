@@ -1,0 +1,20 @@
+{
+  "name": "arxiv_tool_analyzer",
+  "package": "arxiv_tool_analyzer",
+  "version": "1.0.0",
+  "title": "مكتبة arxiv_tool_analyzer للغة APL",
+  "description": "مكتبة arxiv_tool_analyzer للغة APL. كلمات عربية للغة APL تلف حزمة arxiv_tool_analyzer.",
+  "entry": "arxiv_tool_analyzer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arxiv_tool_analyzer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arxiv_tool_analyzer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arxiv_tool_analyzer"
+}
