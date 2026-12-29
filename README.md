@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة arxiv_tool_analyzer للغة APL
 
 مكتبة arxiv_tool_analyzer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arxiv_tool_analyzer`.
